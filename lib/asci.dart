@@ -6,5 +6,6 @@ asctri(){
     for(int j=1;j<=i;j++){
     stdout.write("*");
     }
+    print("");
   }
 }
